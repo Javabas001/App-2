@@ -1,0 +1,5 @@
+{
+  "name": "Blueprint to 3D Model",
+  "description": "An AI-powered tool that analyzes an uploaded blueprint image, generates a corresponding 3D model, and allows you to view and download it as a .stl file.",
+  "requestFramePermissions": []
+}
